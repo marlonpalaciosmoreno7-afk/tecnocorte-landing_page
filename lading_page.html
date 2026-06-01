@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TecnoCorte | La Alquimia del Estilo</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#082b72",
+                        "surface-bright": "#393939",
+                        "on-secondary-fixed-variant": "#584400",
+                        "on-surface": "#e2e2e2",
+                        "surface-tint": "#e9c349",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-tertiary-fixed-variant": "#27438a",
+                        "on-primary-fixed": "#241a00",
+                        "tertiary-fixed-dim": "#b4c5ff",
+                        "on-error-container": "#ffdad6",
+                        "inverse-on-surface": "#303030",
+                        "outline": "#99907c",
+                        "on-background": "#e2e2e2",
+                        "on-secondary": "#3d2f00",
+                        "surface": "#131313",
+                        "on-tertiary-fixed": "#00174b",
+                        "inverse-surface": "#e2e2e2",
+                        "secondary-fixed-dim": "#eac249",
+                        "secondary-container": "#b08c10",
+                        "on-error": "#690005",
+                        "surface-container-highest": "#353535",
+                        "surface-container-high": "#2a2a2a",
+                        "secondary": "#eac249",
+                        "on-secondary-fixed": "#241a00",
+                        "primary-fixed-dim": "#e9c349",
+                        "primary-fixed": "#ffe088",
+                        "on-surface-variant": "#d0c5af",
+                        "error": "#ffb4ab",
+                        "tertiary-container": "#97b0ff",
+                        "surface-variant": "#353535",
+                        "surface-dim": "#131313",
+                        "surface-container": "#1f1f1f",
+                        "outline-variant": "#4d4635",
+                        "on-tertiary-container": "#254188",
+                        "on-primary-fixed-variant": "#574500",
+                        "on-primary-container": "#554300",
+                        "tertiary": "#bfcdff",
+                        "on-primary": "#3c2f00",
+                        "error-container": "#93000a",
+                        "on-secondary-container": "#352800",
+                        "secondary-fixed": "#ffe08b",
+                        "background": "#131313",
+                        "tertiary-fixed": "#dbe1ff",
+                        "primary": "#f2ca50",
+                        "inverse-primary": "#735c00",
+                        "surface-container-low": "#1b1b1b",
+                        "primary-container": "#d4af37"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "display": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #131313;
+            color: #e2e2e2;
+            font-family: 'Manrope', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(19, 19, 19, 0.4) 0%, rgba(19, 19, 19, 0.9) 80%, rgba(19, 19, 19, 1) 100%);
+        }
+        .gold-shimmer {
+            background: linear-gradient(135deg, #f2ca50 0%, #d4af37 100%);
+        }
+        .glass-nav {
+            background: rgba(19, 19, 19, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        .premium-border {
+            border: 1px solid rgba(242, 202, 80, 0.1);
+        }
+        .premium-border:hover {
+            border: 1px solid rgba(242, 202, 80, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary/30 selection:text-primary">
+<!-- Fixed Header -->
+<nav class="fixed top-0 w-full z-50 glass-nav border-b border-white/5">
+<div class="flex justify-between items-center px-6 md:px-12 py-5 max-w-7xl mx-auto">
+<div class="font-headline text-2xl font-bold text-primary tracking-tight">TecnoCorte</div>
+<div class="hidden md:flex gap-10">
+<a class="font-body text-sm uppercase tracking-widest text-primary font-bold border-b-2 border-primary pb-1" href="#">Services</a>
+<a class="font-body text-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Shop</a>
+<a class="font-body text-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Barbers</a>
+<a class="font-body text-sm uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Bookings</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden sm:flex gap-5">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-all">shopping_bag</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-primary transition-all">person</span>
+</div>
+<button class="gold-shimmer text-on-primary font-bold py-2.5 px-6 rounded-md hover:brightness-110 transition-all active:scale-95 text-xs uppercase tracking-widest">Reserva</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury Barber Interior" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uj03oLMNRfh0QoaZ32kzwxkp0I5SURqkWWZu0eHDEOOwt0g8iB3wKn33VTpm9EAj_W6-moAS9bSfqOSamdXBradX5dC_KN9cejPGlN1beUE0ZfXHQAR5t3AjFPx_1PAQWTjZX_HA6LlAnSR7JatBOx1ZWompbzKUt_fToT2SROIG7A4HwqPALclUr11LnijsvYPD4Xoy_NBbPihTfo2lDiizcm83shn2IhMLNVK24xGQfnWQqYxVcMLnU2m"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-4xl pt-20">
+<h1 class="font-display text-5xl md:text-8xl font-bold text-on-surface leading-tight tracking-tight mb-8">La Alquimia del Estilo</h1>
+<p class="font-body text-lg md:text-xl text-on-surface-variant mb-12 max-w-2xl mx-auto leading-relaxed">
+            Reserva tu corte sin filas y sin perder tiempo. La precisión tecnológica se encuentra con el arte clásico de la barbería premium.
+        </p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center">
+<button class="gold-shimmer text-on-primary font-bold py-4 px-12 rounded-md hover:shadow-[0_0_30px_rgba(242,202,80,0.3)] transition-all uppercase tracking-widest text-sm">Ver Peluquerías</button>
+<button class="border border-primary/40 bg-white/5 backdrop-blur-md text-primary font-bold py-4 px-12 rounded-md hover:bg-primary/10 transition-all uppercase tracking-widest text-sm">Nuestros Servicios</button>
+</div>
+</div>
+</header>
+<!-- Stats Section -->
+<section class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container-low p-12 flex flex-col items-center text-center rounded-xl premium-border transition-all">
+<span class="font-display text-5xl text-primary font-bold mb-4">500+</span>
+<span class="font-label text-xs uppercase tracking-[0.3em] text-on-surface-variant">Estudios Afiliados</span>
+</div>
+<div class="bg-surface-container-high p-12 flex flex-col items-center text-center rounded-xl border border-primary/30 shadow-[0_20px_40px_rgba(242,202,80,0.05)]">
+<span class="font-display text-5xl text-primary font-bold mb-4">20k</span>
+<span class="font-label text-xs uppercase tracking-[0.3em] text-on-surface-variant">Clientes Activos</span>
+</div>
+<div class="bg-surface-container-low p-12 flex flex-col items-center text-center rounded-xl premium-border transition-all">
+<span class="font-display text-5xl text-primary font-bold mb-4">15min</span>
+<span class="font-label text-xs uppercase tracking-[0.3em] text-on-surface-variant">Ahorro Promedio</span>
+</div>
+</div>
+</section>
+<!-- Artistas Maestros -->
+<section class="py-32 px-6 md:px-12 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-6 border-l-2 border-primary/20 pl-8">
+<div>
+<h2 class="font-display text-4xl md:text-5xl font-bold mb-4">Artistas Maestros</h2>
+<p class="text-on-surface-variant max-w-md text-lg">Descubre a los alquimistas que transformarán tu imagen con precisión quirúrgica y visión artística.</p>
+</div>
+<div class="hidden md:block w-32 h-[1px] bg-primary/20 mb-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+<!-- Barber 1 -->
+<div class="group">
+<div class="relative overflow-hidden mb-8 aspect-[4/5] rounded-lg">
+<img alt="Julián Valencia" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 scale-105 group-hover:scale-100" src="https://lh3.googleusercontent.com/aida/ADBb0uhNgR_gCb2BeCnrDHc8twhmOWm5qjN8Q338WRRvzvErtnFUUirNSo3NjgTSRB9etiJIw5Tbs1C_aTxiVAiKGSvbag6dHHPGlRXtAZ3WBNaNwbtyyoDEDl43drWbngGDo4zMnCa7RabRHBbqMmoYEbYAp1PpirBOu9oMv79cGw4CLaRJ3VOFnuZWc_1OG6S6F__kd_1htGqwxqmchEmuDZGeVSK4nSSpcWZC-G3AVc8QP4D-RDH6CpMzGeO3"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80 group-hover:opacity-40 transition-opacity duration-700"></div>
+</div>
+<h3 class="font-display text-2xl font-bold mb-1">Julián Valencia</h3>
+<p class="font-label text-xs uppercase tracking-widest text-primary mb-6">Especialista en Skin Fade</p>
+<button class="text-primary hover:text-white transition-all flex items-center gap-3 group/btn">
+<span class="font-label text-xs tracking-[0.2em] font-bold">RESERVAR</span>
+<span class="material-symbols-outlined text-sm group-hover/btn:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+<!-- Barber 2 -->
+<div class="group md:mt-16">
+<div class="relative overflow-hidden mb-8 aspect-[4/5] rounded-lg">
+<img alt="Mateo Arango" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 scale-105 group-hover:scale-100" src="https://lh3.googleusercontent.com/aida/ADBb0uiOtti32VaUVi0SACWD5uWR5WspkSPLuvOLnel7P1sh_aDyqHHtnCN5BDB0D93XmBGoI1PP66orwalz6M8D89i6sG-XOdHIa9-ifc-bYXlyjQwoGmX1UKO51NgV7jb3rAorf75uhubmyinU2i_GLyOL07TCpsyT1oIK0_rC5D_KSBcXafAtiMvkdtirUiSNo2Ax7_S5dZx6CEYUnFlm21-sMqLR6orVKk60yT2fKIuQ4ntW30O_3PpsLEYs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80 group-hover:opacity-40 transition-opacity duration-700"></div>
+</div>
+<h3 class="font-display text-2xl font-bold mb-1">Mateo Arango</h3>
+<p class="font-label text-xs uppercase tracking-widest text-primary mb-6">Barba y Perfilado Clásico</p>
+<button class="text-primary hover:text-white transition-all flex items-center gap-3 group/btn">
+<span class="font-label text-xs tracking-[0.2em] font-bold">RESERVAR</span>
+<span class="material-symbols-outlined text-sm group-hover/btn:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+<!-- Barber 3 -->
+<div class="group">
+<div class="relative overflow-hidden mb-8 aspect-[4/5] rounded-lg">
+<img alt="Daniel Vargas" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 scale-105 group-hover:scale-100" src="https://lh3.googleusercontent.com/aida/ADBb0ugbG46lk-ly5kuL-td_1ll8FN82LPejDwmCrRdeBSZ_fPPIHvrxrHYVeO79d7eoZlJWpnyKKJyKQKQe3IZq71XbDD8F8pYqMBsm-lxt_it39K3qOqD2nqBmQahtAxfhUq1_AmWqqdUCcNsqgvYLXGUXpA8yfNrch4eNf5VtzymKl4UL1cMO84GZztQLfWmlChNYDNuTRVfYnnRzp20f5aawmOLRAK9cQ9WFgs61T8b6VvFXqLrl-3NHidiL"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80 group-hover:opacity-40 transition-opacity duration-700"></div>
+</div>
+<h3 class="font-display text-2xl font-bold mb-1">Daniel Vargas</h3>
+<p class="font-label text-xs uppercase tracking-widest text-primary mb-6">Maestro en Rituales Alquimistas</p>
+<button class="text-primary hover:text-white transition-all flex items-center gap-3 group/btn">
+<span class="font-label text-xs tracking-[0.2em] font-bold">RESERVAR</span>
+<span class="material-symbols-outlined text-sm group-hover/btn:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Nuestros Servicios -->
+<section class="py-32 px-6 md:px-12 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-24">
+<h2 class="font-display text-4xl md:text-6xl font-bold mb-8">Nuestros Servicios</h2>
+<div class="flex items-center justify-center gap-4">
+<div class="w-16 h-[1px] bg-primary/40"></div>
+<div class="w-2.5 h-2.5 rotate-45 bg-primary"></div>
+<div class="w-16 h-[1px] bg-primary/40"></div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="bg-surface-container-low p-12 rounded-xl group hover:-translate-y-3 transition-all duration-500 premium-border">
+<span class="material-symbols-outlined text-6xl text-primary mb-10 block" data-weight="fill">content_cut</span>
+<h4 class="font-display text-2xl font-bold mb-6">Cortes de Autor</h4>
+<p class="text-on-surface-variant leading-relaxed mb-10 text-lg">Diseños personalizados que se adaptan a la estructura ósea y personalidad de cada cliente.</p>
+<div class="text-primary font-bold font-label tracking-[0.2em] border-t border-white/5 pt-6 text-sm">DESDE $20.000</div>
+</div>
+<div class="bg-surface-container-high p-12 rounded-xl border-2 border-primary/20 group hover:-translate-y-3 transition-all duration-500 shadow-[0_30px_60px_rgba(242,202,80,0.1)] relative">
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-on-primary px-4 py-1 text-[10px] font-bold tracking-widest uppercase rounded-full">Más Popular</div>
+<span class="material-symbols-outlined text-6xl text-primary mb-10 block" data-weight="fill">face_5</span>
+<h4 class="font-display text-2xl font-bold mb-6">Perfilado de Barba</h4>
+<p class="text-on-surface-variant leading-relaxed mb-10 text-lg">Uso de toalla caliente y navaja clásica para un acabado impecable y una piel descansada.</p>
+<div class="text-primary font-bold font-label tracking-[0.2em] border-t border-primary/10 pt-6 text-sm">DESDE $18.000</div>
+</div>
+<div class="bg-surface-container-low p-12 rounded-xl group hover:-translate-y-3 transition-all duration-500 premium-border">
+<span class="material-symbols-outlined text-6xl text-primary mb-10 block" data-weight="fill">spa</span>
+<h4 class="font-display text-2xl font-bold mb-6">Rituales Alquimistas</h4>
+<p class="text-on-surface-variant leading-relaxed mb-10 text-lg">Tratamientos capilares profundos con aceites esenciales y masajes de relajación craneal.</p>
+<div class="text-primary font-bold font-label tracking-[0.2em] border-t border-white/5 pt-6 text-sm">DESDE $35.000</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Shop Preview -->
+<section class="py-32 px-6 md:px-12 bg-surface-container-lowest overflow-hidden">
+<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-20">
+<div class="w-full lg:w-1/2">
+<h2 class="font-display text-4xl md:text-5xl font-bold mb-10 leading-tight">Esencia de Lujo</h2>
+<p class="text-xl text-on-surface-variant mb-14 leading-relaxed">Nuestra línea exclusiva de productos 'Alquimia' utiliza ingredientes naturales de la más alta pureza para mantener tu estilo intacto hasta tu próxima visita.</p>
+<div class="space-y-6 mb-14">
+<div class="flex items-center gap-6 p-6 rounded-lg bg-surface-container-low border border-white/5 hover:bg-surface-container transition-all group/item">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest flex items-center justify-center text-primary font-bold text-lg group-hover/item:bg-primary group-hover/item:text-on-primary transition-colors">01</div>
+<div>
+<h5 class="font-display text-xl font-bold">Aceite de Alquimista</h5>
+<p class="text-sm text-on-surface-variant">Nutrición profunda para barbas exigentes.</p>
+</div>
+</div>
+<div class="flex items-center gap-6 p-6 rounded-lg bg-surface-container-low border border-white/5 hover:bg-surface-container transition-all group/item">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest flex items-center justify-center text-primary font-bold text-lg group-hover/item:bg-primary group-hover/item:text-on-primary transition-colors">02</div>
+<div>
+<h5 class="font-display text-xl font-bold">Pomada de Cera de Oro</h5>
+<p class="text-sm text-on-surface-variant">Fijación fuerte con brillo satinado premium.</p>
+</div>
+</div>
+</div>
+<button class="text-primary font-bold uppercase tracking-[0.3em] flex items-center gap-4 hover:gap-8 transition-all text-xs">
+<span>Explorar la Tienda</span>
+<span class="material-symbols-outlined">arrow_right_alt</span>
+</button>
+</div>
+<div class="w-full lg:w-1/2 relative group">
+<div class="absolute -inset-10 bg-primary/5 rounded-full blur-[100px] group-hover:bg-primary/10 transition-all duration-1000"></div>
+<div class="relative z-10 p-4 bg-white/5 rounded-3xl backdrop-blur-sm border border-white/10">
+<img alt="Producto premium TecnoCorte" class="w-full h-auto rounded-2xl shadow-2xl hover:scale-[1.02] transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0ujYJ67Rob4YAAbLMx9coOS1v2pcObKPM1uEM65p9DBSV4sdxzh05dpHWPVhx78SkAh4wUazxAustHwzDaeuIJM8RKJaZLzF5PqhZf3ny-F8lCv3GYhJDHODJxeuSGd8Eom2-I44tKuBlATGHDDu0gGp8ygXruYRIXCaXXuQFApV3hZ53oHFnJ-4FvBCA4asOZFPA7opfh37YTuZ1TfL6BUqmlTvoZu8PHt8fiYNxXI8joTFDbIM_0fW77c"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-32 px-6 md:px-12 bg-surface">
+<div class="max-w-4xl mx-auto text-center">
+<span class="material-symbols-outlined text-primary/40 text-7xl mb-12 block" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<div class="min-h-[280px] flex flex-col justify-center" id="testimonial-slider">
+<div class="testimonial-item transition-all duration-1000">
+<p class="font-display text-3xl md:text-5xl italic mb-12 leading-tight text-on-surface">"Me encantó la app. La facilidad para encontrar al barbero perfecto y agendar en segundos es lo que necesitaba mi rutina."</p>
+<div class="flex flex-col items-center">
+<div class="w-12 h-[1px] bg-primary mb-6"></div>
+<div class="font-label text-sm uppercase tracking-[0.4em] text-primary mb-2">Julian V.</div>
+<div class="text-on-surface-variant text-xs uppercase tracking-widest">Cliente desde 2022</div>
+</div>
+</div>
+</div>
+<div class="flex justify-center gap-4 mt-20">
+<button class="w-16 h-[2px] bg-primary slider-dot" data-index="0"></button>
+<button class="w-16 h-[2px] bg-white/10 slider-dot hover:bg-primary/50 transition-all" data-index="1"></button>
+<button class="w-16 h-[2px] bg-white/10 slider-dot hover:bg-primary/50 transition-all" data-index="2"></button>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 px-6 md:px-12 bg-surface-container-lowest text-center border-y border-white/5">
+<div class="max-w-4xl mx-auto">
+<h2 class="font-display text-5xl md:text-7xl font-bold mb-10 tracking-tight">Transforma tu imagen hoy</h2>
+<p class="text-xl text-on-surface-variant mb-14 max-w-2xl mx-auto leading-relaxed">Únete a la élite del estilo. Descarga TecnoCorte y agenda tu próximo ritual de belleza en segundos.</p>
+<div class="flex flex-wrap justify-center gap-6">
+<button class="gold-shimmer text-on-primary font-bold py-5 px-14 rounded-md hover:scale-105 transition-all uppercase tracking-widest text-sm shadow-xl shadow-primary/10">Descargar App</button>
+<button class="border border-white/20 text-on-surface py-5 px-14 rounded-md hover:border-primary hover:bg-white/5 transition-all uppercase tracking-widest text-sm">Encuentra tu Barbería</button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface py-20 px-6 md:px-12">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-20">
+<div class="space-y-6">
+<div class="font-headline text-3xl text-primary font-bold">TecnoCorte</div>
+<p class="text-on-surface-variant max-w-xs text-sm leading-relaxed">Fusionando la maestría artesanal con la innovación digital para el hombre moderno.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12 w-full md:w-auto">
+<div>
+<h6 class="text-xs uppercase tracking-[0.2em] font-bold text-on-surface mb-6">Explora</h6>
+<div class="flex flex-col gap-4">
+<a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Servicios</a>
+<a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Tienda</a>
+<a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Barberos</a>
+</div>
+</div>
+<div>
+<h6 class="text-xs uppercase tracking-[0.2em] font-bold text-on-surface mb-6">Legal</h6>
+<div class="flex flex-col gap-4">
+<a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacidad</a>
+<a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Términos</a>
+<a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Cookies</a>
+</div>
+</div>
+<div>
+<h6 class="text-xs uppercase tracking-[0.2em] font-bold text-on-surface mb-6">Social</h6>
+<div class="flex flex-col gap-4">
+<a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Twitter</a>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-on-surface-variant font-body text-[10px] uppercase tracking-[0.3em] text-center md:text-left">
+                © 2024 TecnoCorte. The Modern Alchemist. All rights reserved.
+            </div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors">language</span>
+<span class="material-symbols-outlined text-on-surface-variant hover:text-primary cursor-pointer transition-colors">help</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    // Testimonial logic
+    const testimonials = [
+        { text: "Me encantó la app. La facilidad para encontrar al barbero perfecto y agendar en segundos es lo que necesitaba mi rutina.", author: "Julian V.", meta: "Cliente desde 2022" },
+        { text: "Excelente servicio. Los productos de la tienda Alquimia son de otro nivel, mi barba nunca se vio tan bien cuidada.", author: "Carlos M.", meta: "Cliente Premium" },
+        { text: "Muy fácil reservar. Olvídate de las esperas eternas, aquí la precisión es real tanto en el corte como en el tiempo.", author: "Andrés R.", meta: "Usuario Frecuente" }
+    ];
+    
+    let currentIdx = 0;
+    const container = document.getElementById('testimonial-slider');
+    const dots = document.querySelectorAll('.slider-dot');
+
+    function updateTestimonial(idx) {
+        currentIdx = idx;
+        container.style.opacity = '0';
+        container.style.transform = 'translateY(10px)';
+        
+        // Update dots
+        dots.forEach((dot, i) => {
+            dot.classList.toggle('bg-primary', i === idx);
+            dot.classList.toggle('bg-white/10', i !== idx);
+        });
+
+        setTimeout(() => {
+            container.innerHTML = `
+                <div class="testimonial-item">
+                    <p class="font-display text-3xl md:text-5xl italic mb-12 leading-tight text-on-surface">"${testimonials[currentIdx].text}"</p>
+                    <div class="flex flex-col items-center">
+                        <div class="w-12 h-[1px] bg-primary mb-6"></div>
+                        <div class="font-label text-sm uppercase tracking-[0.4em] text-primary mb-2">${testimonials[currentIdx].author}</div>
+                        <div class="text-on-surface-variant text-xs uppercase tracking-widest">${testimonials[currentIdx].meta}</div>
+                    </div>
+                </div>
+            `;
+            container.style.opacity = '1';
+            container.style.transform = 'translateY(0)';
+        }, 500);
+    }
+
+    setInterval(() => {
+        updateTestimonial((currentIdx + 1) % testimonials.length);
+    }, 6000);
+
+    dots.forEach((dot, i) => {
+        dot.addEventListener('click', () => updateTestimonial(i));
+    });
+</script>
+</body></html>
